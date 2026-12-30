@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **End-of-life.** This branch is no longer maintained and receives no updates, including security fixes. Only the latest Seatplus 5.x release is supported.
+> To install the current version, see https://seatplus.net/docs/installation.
+
 # auth
 handels authentication for web and eveapi
 
